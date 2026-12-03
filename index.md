@@ -1,4 +1,4 @@
 ---
-title: 1738
+title: 81
 ---
-i'm like hey wassup hello
+journal entry day 1: if oscar piastri doesn't podium this weekend i am going to be depressed until march
